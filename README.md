@@ -24,10 +24,12 @@ achievements with them. **Reborn** puts them back: everything runs on your own P
 | | |
 |---|---|
 | **Single player** | Press **SINGLE PLAYER** on the main menu: straight into your world, even if you press it the moment the menu appears. |
-| **Play with friends** | In **PLAY ONLINE** you see your friends' worlds, plus an **`Invite <friend name>`** row for every friend who is online: select it, press JOIN, and they get a Steam invite. Or accept a Steam "Join Game". |
-| **Your saves** | The world and every player's character are saved on the host's PC. Start the game again and carry on. |
+| **Play with friends** | Invite a friend from inside your world with the Steam overlay (**Shift+Tab**, friends list, **Invite to game**). Or join a friend's world from **PLAY ONLINE**. |
+| **Host your own world** | **HOST** in the server browser loads your save, or starts a new world. **SERVER SETTINGS** on the main menu sets the difficulty, enemy damage, PvP events, day and night length, Flops from enemies, enemy respawn and meteors, with boxes for your own numbers. A **status box** shows whether your world is online, starting or offline. |
+| **Port check** | **PORT CHECK** on the main menu finds out why friends can't reach you (a program using the port, Windows Firewall, your router) and tells you how to fix it. |
+| **Your saves** | The world and every player's character are saved on the host's PC. Start the game again and carry on. The last 6 good copies of the save files are kept, and a damaged file is put back when the world starts. |
 | **Achievements** | Unlocks are saved and written to Steam again. Works in your own world too (v1.1.0 fixed the world server never counting stats). |
-| **Plugins** | Small add-ons that ship with Reborn, each with an on/off switch in the new **PLUGINS** screen on the Esc menu: a **minimap** (top right, turns with you, shows your pins and alliance mates), **map pins and alliance mates on the compass**, **map zoom up to 32x**, a **detailed map** with terrain shading and **resource dots**. Changes apply the next time the game starts. |
+| **Plugins** | Small add-ons that ship with Reborn, each with an on/off switch in the new **PLUGINS** screen on the Esc menu: a **minimap** (top right, turns with you, shows your pins and alliance mates), **map pins and alliance mates on the compass**, **map zoom up to 32x**, a **detailed map** with terrain shading and **resource dots**, a different colour for each kind of resource. Changes apply the next time the game starts. |
 | **Built into the game** | REBORN is in the title logo and the mod version sits in the corner of the main menu. No overlay, no extra window, works in fullscreen at any resolution. |
 | **Updates itself** | Checks this page when the game starts and installs new versions. |
 | **Fully reversible** | Run the setup again and press **Uninstall** to put the game back exactly as it was. |
@@ -44,11 +46,26 @@ Your friends do the same, then you can play together.
 
 ## Playing with friends
 
-1. **Host:** just play. Once your world is up, Reborn opens the ports on your router and tells Steam you're hosting.
-2. **Invite someone:** in **PLAY ONLINE**, select **`Invite <friend name>`** and press **JOIN**. They get a Steam invite; accepting it starts their game and joins your world.
-3. **Join someone:** a friend who is hosting shows up as **`<friend name>'s world`** in PLAY ONLINE. Select it and press JOIN.
+1. **Host:** press **HOST** in PLAY ONLINE. Your save loads, or a new world starts. Once it is up, Reborn opens the ports on your router and tells Steam you're hosting. The status box on the main menu says **ONLINE**.
+2. **Invite someone:** load into your world, press **Shift+Tab** to open the Steam overlay, open your friends list and choose **Invite to game** next to a friend. They get a Steam invite; accepting it starts their game and joins your world.
+3. **Join someone:** a friend who is hosting shows up as **`<friend name>'s world`** in PLAY ONLINE. Select it and press **JOIN**. JOIN is only for your friends' worlds; HOST is for your own.
 4. **Continue later:** the host starts the game again (the world loads from their PC); friends join the same way and get their characters back.
    Your friend can't continue your world when you're offline: your PC is the server.
+
+### Host settings
+
+Press **SERVER SETTINGS** on the main menu. Type your own numbers in the boxes and press **APPLY**: your world restarts once (only when nobody is in it).
+
+| Setting | What it does |
+|---|---|
+| **Difficulty** | Easy, Normal or Hard: how tough the creatures are. |
+| **Enemy damage** | Default (follows the difficulty), x0.5, x1, x1.5, x2, x3 or x5. |
+| **PvP event starts every (min)** | How often a new PvP event starts. |
+| **PvP event lasts (min)** | How long an event stays up when nobody uses its terminal. |
+| **Daytime (min)** / **Nighttime (min)** | How long day and night last, in real minutes. Set them separately: short nights, long days. |
+| **Flops from enemies (x)** | Multiple of the game's own: 2 is double, 0.5 is half, 0 is none. |
+| **Enemy respawn every (min)** | How often the world refills its enemies, from 3 to 300. |
+| **Meteor shower (min)** | One number, a range like 5-10, or 0 for no meteors. |
 
 Everyone needs Reborn installed.
 
@@ -81,8 +98,14 @@ Uninstalling reverses every one of these. The game's own pak is never modified. 
 <details>
 <summary><b>My friends can't join my world</b></summary>
 
-Your router has to let them in. Reborn asks it to open the ports automatically (UPnP). If your router doesn't allow that,
+Press **PORT CHECK** on the main menu: it tells you what is wrong. Your router has to let them in. Reborn asks it to open the ports automatically (UPnP). If your router doesn't allow that,
 forward **UDP 7777** and **UDP 15000** to your PC in the router settings.
+</details>
+
+<details>
+<summary><b>The game crashed</b></summary>
+
+Reborn saves one zip with the crash details, the logs and your save files in `%LOCALAPPDATA%\MemoriesOfMarsReborn\crash-reports` and shows where it is. Send that file when you report the problem.
 </details>
 
 <details>
@@ -104,6 +127,12 @@ Check that "Memories of Mars" isn't muted in the Windows volume mixer.
 </details>
 
 ## What's new
+
+**1.2.0** — The host runs the world. **SERVER SETTINGS** (difficulty, enemy damage, PvP event interval and length, separate day and night length, Flops from enemies, enemy respawn, meteors), a **HOST** button, a live **server status box**, a **PORT CHECK** button, no more daily shutdown at 12:00 and 00:00 UTC, resource map colours for 13 kinds of resource, smoother play (lighter plugins, 60 FPS cap), safer saves (the world server shuts down by itself, backups, repair) and a crash report zip. Invite rows are gone from the server browser: invite from inside your world with the Steam overlay.
+
+**1.1.1** — Skin terminals work (the world server no longer says it is private). Achievements and stats work on every start.
+
+**1.1.0** — Plugins: minimap, compass markers, map zoom, detailed map with resource dots. Achievements and stats work in your own world, and Flops events start with one player.
 
 **1.0.1** — Players now show under their own Steam name in the player list (before, everyone appeared with the host's or your own name).
 
