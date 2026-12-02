@@ -25,7 +25,7 @@ achievements with them. **Reborn** puts them back: everything runs on your own P
 |---|---|
 | **Single player** | Press **SINGLE PLAYER** on the main menu: straight into your world, even if you press it the moment the menu appears. |
 | **Play with friends** | Invite a friend from inside your world with the Steam overlay (**Shift+Tab**, friends list, **Invite to game**). Or join a friend's world from **PLAY ONLINE**. |
-| **Host your own world** | **HOST** in the server browser loads your save, or starts a new world. **SERVER SETTINGS** on the main menu sets the difficulty, enemy damage, PvP events, day and night length, Flops from enemies, enemy respawn and meteors, with boxes for your own numbers. A **status box** shows whether your world is online, starting or offline. |
+| **Host your own world** | **HOST** in the server browser loads your save, or starts a new world. **SERVER SETTINGS** on the main menu sets the difficulty, enemy damage, PvP events, day and night length, Flops from enemies, enemy respawn, meteors and a multiplier for every resource, with boxes for your own numbers. A **status box** shows whether your world is online, starting or offline. |
 | **Port check** | **PORT CHECK** on the main menu finds out why friends can't reach you (a program using the port, Windows Firewall, your router) and tells you how to fix it. |
 | **Your saves** | The world and every player's character are saved on the host's PC. Start the game again and carry on. The last 6 good copies of the save files are kept, and a damaged file is put back when the world starts. |
 | **Achievements** | Unlocks are saved and written to Steam again. Works in your own world too (v1.1.0 fixed the world server never counting stats). |
@@ -66,6 +66,7 @@ Press **SERVER SETTINGS** on the main menu. Type your own numbers in the boxes a
 | **Flops from enemies (x)** | Multiple of the game's own: 2 is double, 0.5 is half, 0 is none. |
 | **Enemy respawn every (min)** | How often the world refills its enemies, from 3 to 300. |
 | **Meteor shower (min)** | One number, a range like 5-10, or 0 for no meteors. |
+| **Resource multipliers (x)** | One row per resource (21: Acid, Aluminium, Biomass, Carbon Fiber, Copper, Deuterium, Elektron, Explosive Compound, Explosive Residues, High-Carbon Steel, Iron, Iron Ore, Magnesium, Magnesium Ore, Nitrate, Plant Parts, Power Core, Scrap Metal, Silicon, Titanium, Titanium Ore). How much you get from mining, pickups, enemies and dismantling: 2 is double, 0.5 is half, 0 is none. They are on pages 1 to 3: press **NEXT PAGE**. |
 
 Everyone needs Reborn installed.
 
@@ -127,6 +128,8 @@ Check that "Memories of Mars" isn't muted in the Windows volume mixer.
 </details>
 
 ## What's new
+
+**1.2.1 (final update)** — **Resource multipliers**: SERVER SETTINGS now has one multiplier per resource (21 of them), applied to mining, pickups, enemy loot and dismantling. The settings screen has pages (**NEXT PAGE**). Borderless fullscreen by default (exclusive fullscreen froze the game for up to a second on display changes). **This is the last feature update of Reborn: from now on only bug fixes.**
 
 **1.2.0** — The host runs the world. **SERVER SETTINGS** (difficulty, enemy damage, PvP event interval and length, separate day and night length, Flops from enemies, enemy respawn, meteors), a **HOST** button, a live **server status box**, a **PORT CHECK** button, no more daily shutdown at 12:00 and 00:00 UTC, resource map colours for 13 kinds of resource, smoother play (lighter plugins, 60 FPS cap), safer saves (the world server shuts down by itself, backups, repair) and a crash report zip. Invite rows are gone from the server browser: invite from inside your world with the Steam overlay.
 
